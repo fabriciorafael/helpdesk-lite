@@ -1,16 +1,41 @@
-# React + Vite
+# HelpDesk Lite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sistema para registrar e acompanhar chamados de suporte técnico, feito com React.
 
-Currently, two official plugins are available:
+🔗 **Acesse:** https://helpdesk-lite-beta.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Funcionalidades
 
-## React Compiler
+- Cadastro de chamados (solicitante, setor e prioridade)
+- Painel com a contagem de chamados por status
+- Filtro por status
+- Mudança de status: Aberto, Em andamento e Concluído
+- Detalhes do chamado com histórico de anotações
+- Dados salvos no navegador (LocalStorage)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tecnologias
 
-## Expanding the ESLint configuration
+React, JavaScript, CSS, Vite e Vercel.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Como rodar no seu computador
+
+```bash
+git clone https://github.com/fabriciorafael/helpdesk-lite.git
+cd helpdesk-lite
+npm install
+npm run dev
+```
+
+## Limitações
+
+Projeto de estudo: não tem login nem banco de dados. Os chamados ficam salvos apenas no navegador de quem usa.
+
+## Próximos passos
+
+- Registrar mudanças de status no histórico
+- Separar a interface em mais componentes
+
+## Autor
+
+Fabrício Rafael
+[GitHub](https://github.com/fabriciorafael) · [LinkedIn](https://linkedin.com/in/fabricio-rafaeldev)
